@@ -1,20 +1,20 @@
 {
-  "name": "pyecharts",
-  "package": "pyecharts",
-  "version": "1.0.0",
-  "title": "مكتبة pyecharts — مكتبة pyecharts للغة APL للغة APL",
-  "description": "مكتبة pyecharts للغة APL. كلمات عربية للغة APL تلف حزمة pyecharts.",
-  "entry": "pyecharts_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyecharts"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyecharts"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyecharts"
+ "name": "pyecharts",
+ "package": "pyecharts",
+ "version": "1.0.0",
+ "title": "مكتبة pyecharts للغة APL",
+ "description": "مكتبة pyecharts للغة APL. كلمات عربية للغة APL تلف حزمة pyecharts.",
+ "entry": "pyecharts_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyecharts"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyecharts"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyecharts"
 }
