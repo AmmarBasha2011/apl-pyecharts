@@ -3,7 +3,7 @@
  "package": "pyecharts",
  "version": "1.0.0",
  "title": "مكتبة pyecharts للغة APL",
- "description": "مكتبة pyecharts للغة APL. كلمات عربية للغة APL تلف حزمة pyecharts.",
+ "description": "إنشاء رسوم بيانية تفاعلية بأسماء عربية: المخططات والخيارات والخرائط.",
  "entry": "pyecharts_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
